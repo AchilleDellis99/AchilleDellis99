@@ -1,4 +1,4 @@
-- # 👋 Hey, I'm Achille Dellìs
+# 👋 Hey, I'm Achille Dellìs
 
 💻 **Cybersecurity Specialist** with a strong passion for automation, threat analysis, and the Apple ecosystem.  
 I love understanding how systems work — and how they can be exploited — to build smarter defenses.  
@@ -38,15 +38,15 @@ Most of my personal projects revolve around scripting, security tooling, and mac
 ---
 
 ## 🌍 Outside of work
-When I’m not in front of a console, I’m usually out in nature — hiking, taking photos, or just exploring new places.  
+When I’m not in front of a console, I’m usually out in nature — hiking, taking photos, or exploring new places.  
 I love the mountains, long trails, and the quiet balance that comes from being outdoors.  
-Photography is another way I like to slow down and observe the world in detail — much like analyzing systems in cybersecurity.  
+Photography helps me slow down and observe the world in detail — much like analyzing systems in cybersecurity.  
 
 ---
 
 ## 📫 Contact
 🔗 [achilledellis.it](https://achilledellis.it)  
-💼 [LinkedIn](https://achilledellis.it/#contacts)  
+💼 [LinkedIn](https://www.linkedin.com/in/achilledellis)  
 📧 Feel free to reach out through the channels listed on my website.
 
 ---
