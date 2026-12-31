@@ -28,6 +28,6 @@ Cybersecurity specialist. I build small tools that save security teams time, and
 
 ## Away from the console
 
-Hiking, mountains and photography.
+Hiking, mountains, photography and playing the accordion. Yes, the orchestra conductor thing runs deep.
 
 [achilledellis.it](https://achilledellis.it/) · [LinkedIn](https://www.linkedin.com/in/achilledellis)
