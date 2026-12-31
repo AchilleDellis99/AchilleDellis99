@@ -1,54 +1,33 @@
-# 👋 Hey, I'm Achille Dellìs
+# Hey, I'm Achille Dellìs
 
-💻 **Cybersecurity Specialist** with a strong passion for automation, threat analysis, and the Apple ecosystem.  
-I love understanding how systems work — and how they can be exploited — to build smarter defenses.  
-Most of my personal projects revolve around scripting, security tooling, and macOS research.
+Cybersecurity specialist. I build small tools that save security teams time, and native macOS apps because I can't leave my trackpad alone.
 
----
+## What I'm building
 
-## 🧠 What I’m passionate about
-- Exploring and studying the **Apple ecosystem** — from macOS internals to system security  
-- Writing **Python** tools to automate SOC tasks and investigations  
-- Using **OSINT** to correlate indicators and trace threat infrastructures  
-- Building **browser extensions** and lightweight web apps for security workflows  
-- Researching **malware behavior** and **EDR evasion techniques**  
-- Constantly learning and sharing knowledge in the cybersecurity community  
+**[SOC Enrich Tool](https://github.com/AchilleDellis99/SOC-Enrich-Tool-MacOS)** · Swift
+<br>IOC enrichment and phishing triage from the Mac menu bar. Paste an IP, domain, hash or a whole suspicious email and check it against dozens of threat intelligence sources.
 
----
+**[NemesIIS Check](https://github.com/AchilleDellis99/nemesiis-check)** · PowerShell
+<br>Shows which Windows PCs on your network are still exposed to NemesIIS and IIS2Bleed. Read-only, nothing to install.
 
-## ⚙️ Skills & Tools
+**[CmdGlide](https://github.com/AchilleDellis99/CmdGlide)** · Swift
+<br>Hold Command and conduct your Mac from the trackpad: volume, video, screenshots and hand-drawn shapes. Tailcoat not included.
 
-**Programming & Automation**
-- 🐍 Python (primary language)  
-- 🌐 JavaScript, HTML, CSS  
-- 💾 SQL basics, some PHP  
-- 🧩 Bash & PowerShell scripting  
+## What I work on
 
-**Cybersecurity & OSINT**
-- SIEM, XDR, EDR platforms  
-- Threat intel tools: MISP, VirusTotal, GreyNoise, Shodan  
-- Network & malware analysis: Wireshark, Nmap, Burp Suite  
-- IOC enrichment, sandboxing, log triage  
+- **SOC automation:** alert triage, IOC enrichment, log analysis
+- **Threat intelligence and OSINT:** connecting indicators, tracing infrastructure
+- **macOS:** internals, system security, native apps
+- **Malware and EDR:** how threats behave, and how they try to slip past defenses
 
-**Systems & Environments**
-- macOS (my main environment)  
-- Linux & Windows  
-- Networking, NGFW, DNS & email security fundamentals  
+## Tools I use
 
----
+- **Languages:** Python, Swift, PowerShell, Bash, JavaScript, PHP, SQL
+- **Security:** SIEM, XDR and EDR platforms, MISP, VirusTotal, GreyNoise, Shodan, Wireshark, Nmap, Burp Suite
+- **Systems:** macOS, Windows, Linux, NGFW, DNS and email security
 
-## 🌍 Outside of work
-When I’m not in front of a console, I’m usually out in nature — hiking, taking photos, or exploring new places.  
-I love the mountains, long trails, and the quiet balance that comes from being outdoors.  
-Photography helps me slow down and observe the world in detail — much like analyzing systems in cybersecurity.  
+## Away from the console
 
----
+Hiking, mountains and photography.
 
-## 📫 Contact
-🔗 [achilledellis.it](https://achilledellis.it)  
-💼 [LinkedIn](https://www.linkedin.com/in/achilledellis)  
-📧 Feel free to reach out through the channels listed on my website.
-
----
-
-> “Security isn’t a product — it’s a continuous process of understanding, learning, and improving.”
+[achilledellis.it](https://achilledellis.it/) · [LinkedIn](https://www.linkedin.com/in/achilledellis)
